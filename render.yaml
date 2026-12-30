@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: frontdesk-sign
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: python3 app.py
+    envVars:
+      - key: SIGN_SPEAK_API_KEY
+        sync: false
+      - key: SIGN_SPEAK_MODEL
+        value: iris.5.glance
